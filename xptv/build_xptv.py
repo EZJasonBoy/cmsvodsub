@@ -234,12 +234,29 @@ def test_cms(item):
 
 
 def check_ext_url(url):
-    """校验本仓库的 ext 地址可用（取回前 4KB 即可）。"""
-    try:
-        status, body = http_get(url, timeout=12)
-        return status == 200 and len(body) > 200 and b"<!DOCTYPE" not in body[:200].upper()
-    except Exception:
-        return False
+    """校验本仓库的 ext 地址可用（容忍 raw 偶发 503，回退 curl / CDN）。"""
+    candidates = [url]
+    if "/raw.githubusercontent.com/" in url:
+        candidates.append(url.replace("raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main",
+                                      "cdn.jsdelivr.net/gh/EZJasonBoy/cmsvodsub@main"))
+    for candidate in candidates:
+        for _ in range(2):
+            try:
+                status, body = http_get(candidate, timeout=12)
+                if status == 200 and len(body) > 200 and b"<!DOCTYPE" not in body[:200].upper():
+                    return True
+            except Exception:
+                pass
+            time.sleep(0.4)
+        if shutil.which("curl"):
+            try:
+                r = subprocess.run(["curl", "-fsSL", "--max-time", "12", "-r", "0-2047", candidate],
+                                   capture_output=True, timeout=15)
+                if r.returncode == 0 and len(r.stdout) > 200:
+                    return True
+            except Exception:
+                pass
+    return False
 
 
 def write_if_changed(path, content):
