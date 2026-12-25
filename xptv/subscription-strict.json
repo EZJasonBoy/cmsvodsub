@@ -1,0 +1,668 @@
+{
+  "sites": [
+    {
+      "name": "155",
+      "type": 1,
+      "api": "https://155api.com/api.php/provide/vod/"
+    },
+    {
+      "name": "360资源(镜像)",
+      "type": 1,
+      "api": "https://360zyzz.com/api.php/provide/vod/"
+    },
+    {
+      "name": "DD┃资源",
+      "type": 1,
+      "api": "https://dd.jzcbed.xyz/api.php/provide/vod/"
+    },
+    {
+      "name": "baofeng2",
+      "type": 1,
+      "api": "https://app.bfzyapi.com/api.php/provide/vod/"
+    },
+    {
+      "name": "itv_03",
+      "type": 1,
+      "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/"
+    },
+    {
+      "name": "优质┃采集",
+      "type": 1,
+      "api": "https://api.yyzy-tv.vip/inc/apijson.php/"
+    },
+    {
+      "name": "光速资源",
+      "type": 1,
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/"
+    },
+    {
+      "name": "光速资源(hls)",
+      "type": 1,
+      "api": "http://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/"
+    },
+    {
+      "name": "厂长┃二号",
+      "type": 1,
+      "api": "https://api.changzhang.tv/api.php/provide/vod/"
+    },
+    {
+      "name": "墨斗|点播",
+      "type": 1,
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/"
+    },
+    {
+      "name": "天堂",
+      "type": 1,
+      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8/"
+    },
+    {
+      "name": "天堂┃弹幕",
+      "type": 1,
+      "api": "http://dyttzy5.tv/api.php/provide/vod/"
+    },
+    {
+      "name": "小鸡资源站",
+      "type": 1,
+      "api": "https://api.xiaojizy.live/provide/vod/"
+    },
+    {
+      "name": "巨量┃资源",
+      "type": 1,
+      "api": "http://caiji.jjzyapi.com/api.php/provide/vod/"
+    },
+    {
+      "name": "巨量资源",
+      "type": 1,
+      "api": "https://api.juliang.live/api/provide/vod/"
+    },
+    {
+      "name": "影视 | 非凡[直连]",
+      "type": 1,
+      "api": "http://ffzy.tv/api.php/provide/vod/"
+    },
+    {
+      "name": "新4K采集",
+      "type": 1,
+      "api": "http://cmsyun2.qijiyun.vip/api.php/provide/vod/"
+    },
+    {
+      "name": "新极品资源站",
+      "type": 1,
+      "api": "https://jipinvip1.com/api.php/provide/vod/"
+    },
+    {
+      "name": "无尽|点播",
+      "type": 1,
+      "api": "https://api.wujinapi.com/api.php/provide/vod/"
+    },
+    {
+      "name": "最大|点播",
+      "type": 1,
+      "api": "http://zuidazy.me/api.php/provide/vod/"
+    },
+    {
+      "name": "最大资源",
+      "type": 1,
+      "api": "https://api.zuidapi.com/api.php/provide/vod/"
+    },
+    {
+      "name": "极速┃二号",
+      "type": 1,
+      "api": "http://www.jisuziyuan.com/api.php/provide/vod/"
+    },
+    {
+      "name": "森林资源|AV",
+      "type": 1,
+      "api": "https://slapibf.com/api.php/provide/vod/"
+    },
+    {
+      "name": "母鸡资源",
+      "type": 1,
+      "api": "https://mujiziyuan00.com/api.php/provide/vod/"
+    },
+    {
+      "name": "母鸡资源(主站)",
+      "type": 1,
+      "api": "https://mujiziyuan.com/api.php/provide/vod/"
+    },
+    {
+      "name": "母鸡资源(镜像)",
+      "type": 1,
+      "api": "https://mujiziyuan01.com/api.php/provide/vod/"
+    },
+    {
+      "name": "爱奇艺资源站",
+      "type": 1,
+      "api": "https://iqiyizyapi.com/api.php/provide/vod/"
+    },
+    {
+      "name": "电影天堂",
+      "type": 1,
+      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/json/"
+    },
+    {
+      "name": "百度云资源",
+      "type": 1,
+      "api": "https://api.apibdzy.com/api.php/provide/vod/"
+    },
+    {
+      "name": "秒播资源",
+      "type": 1,
+      "api": "https://api.zeqaht.com/api.php/provide/vod/"
+    },
+    {
+      "name": "紅牛資源",
+      "type": 1,
+      "api": "http://hongniuzy2.com/api.php/provide/vod/from/hnm3u8/"
+    },
+    {
+      "name": "红牛|点播",
+      "type": 1,
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/"
+    },
+    {
+      "name": "红牛资源(hls)",
+      "type": 1,
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8/"
+    },
+    {
+      "name": "红牛资源③",
+      "type": 1,
+      "api": "https://www.hongniuzy3.com/api.php/provide/vod/"
+    },
+    {
+      "name": "红牛资源站",
+      "type": 1,
+      "api": "http://hongniuzy2.com/api.php/provide/vod/"
+    },
+    {
+      "name": "艾旦影视",
+      "type": 1,
+      "api": "https://lovedan.net/api.php/provide/vod/"
+    },
+    {
+      "name": "虎牙",
+      "type": 1,
+      "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8/"
+    },
+    {
+      "name": "虎牙|点播",
+      "type": 1,
+      "api": "https://www.huyaapi.com/api.php/provide/vod/"
+    },
+    {
+      "name": "虎牙┃资源",
+      "type": 1,
+      "api": "https://huyazy.net/api.php/provide/vod/"
+    },
+    {
+      "name": "虎牙资源",
+      "type": 1,
+      "api": "https://huyazy.com/api.php/provide/vod/"
+    },
+    {
+      "name": "豪华|点播",
+      "type": 1,
+      "api": "https://hhzyapi.com/api.php/provide/vod"
+    },
+    {
+      "name": "豪华资源站",
+      "type": 1,
+      "api": "https://haohuazy.com/api.php/provide/vod/"
+    },
+    {
+      "name": "辣椒资源|AV",
+      "type": 1,
+      "api": "https://apilj.com/api.php/provide/vod/"
+    },
+    {
+      "name": "量子|点播",
+      "type": 1,
+      "api": "https://cj.lziapi.com/api.php/provide/vod/"
+    },
+    {
+      "name": "量子資源",
+      "type": 1,
+      "api": "http://cj.lziapi.com/api.php/provide/vod/from/lzm3u8/"
+    },
+    {
+      "name": "金鹰|点播",
+      "type": 1,
+      "api": "https://jinyingzy.com/api.php/provide/vod/"
+    },
+    {
+      "name": "金鹰资源",
+      "type": 1,
+      "api": "https://jyzyapi.com/provide/vod/from/jinyingm3u8/"
+    },
+    {
+      "name": "金鹰资源",
+      "type": 1,
+      "api": "https://jyzyapi.com/api.php/provide/vod/"
+    },
+    {
+      "name": "非凡资源",
+      "type": 1,
+      "api": "https://api.ffzyapi.com/api.php/provide/vod/"
+    },
+    {
+      "name": "高清资源",
+      "type": 1,
+      "api": "https://api.yzzy-api.com/inc/apijson.php/"
+    },
+    {
+      "name": "魔都|点播",
+      "type": 1,
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/"
+    },
+    {
+      "name": "黑料资源站",
+      "type": 1,
+      "api": "https://heiliaozyapi.com/api.php/provide/vod/"
+    },
+    {
+      "name": "️天堂┃采集",
+      "type": 1,
+      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/at/m3u8/"
+    },
+    {
+      "name": "🍀┃天堂┃资源",
+      "type": 1,
+      "api": "https://api.dyttcj.com/api.php/provide/vod/"
+    },
+    {
+      "name": "🎬电影天堂",
+      "type": 1,
+      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/"
+    },
+    {
+      "name": "🎬金鹰点播",
+      "type": 1,
+      "api": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json/"
+    },
+    {
+      "name": "91jav (無海報)",
+      "type": 3,
+      "api": "csp_91jav",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/91jav.js"
+    },
+    {
+      "name": "EXPORNTOONS",
+      "type": 3,
+      "api": "csp_EXPORNTOONS",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/EXPORNTOONS.js"
+    },
+    {
+      "name": "KoreaPornMovie",
+      "type": 3,
+      "api": "csp_KPM",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/KoreaPornMovie.js"
+    },
+    {
+      "name": "LIBVIO",
+      "type": 3,
+      "api": "csp_fk_libvio",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/libvio.js"
+    },
+    {
+      "name": "Pornhub",
+      "type": 3,
+      "api": "csp_pornhub",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/pornhub.js"
+    },
+    {
+      "name": "Star2 | PAN",
+      "type": 3,
+      "api": "csp_star2",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/star2.js"
+    },
+    {
+      "name": "TG搜 | PAN",
+      "type": 3,
+      "api": "csp_tgs",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/tgs.js"
+    },
+    {
+      "name": "TG搜 | PAN",
+      "type": 3,
+      "api": "csp_tgsxp",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/tgs_xp.js"
+    },
+    {
+      "name": "Taiav",
+      "type": 3,
+      "api": "csp_Taiav",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/taiav.js"
+    },
+    {
+      "name": "age",
+      "type": 3,
+      "api": "csp_fk_age",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/age.js"
+    },
+    {
+      "name": "anfuns",
+      "type": 3,
+      "api": "csp_anfuns",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/anfuns.js"
+    },
+    {
+      "name": "anime1",
+      "type": 3,
+      "api": "csp_anime1",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/anime1.js"
+    },
+    {
+      "name": "avtoday",
+      "type": 3,
+      "api": "csp_avtoday",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/avtoday.js"
+    },
+    {
+      "name": "beeg",
+      "type": 3,
+      "api": "csp_beeg",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/beeg.js"
+    },
+    {
+      "name": "bililive",
+      "type": 3,
+      "api": "csp_bililive",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/bililive.js"
+    },
+    {
+      "name": "catflix",
+      "type": 3,
+      "api": "csp_ys_catflix",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/catflix.js"
+    },
+    {
+      "name": "pandatv",
+      "type": 3,
+      "api": "csp_pandatv",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/pandatv.js"
+    },
+    {
+      "name": "xHamster",
+      "type": 3,
+      "api": "csp_xhamster",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/xhamster.js"
+    },
+    {
+      "name": "ギリギリ动漫",
+      "type": 3,
+      "api": "csp_fk_ai",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/ai.js"
+    },
+    {
+      "name": "云盘吧 | PAN",
+      "type": 3,
+      "api": "csp_yunpan8",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/fk_yunpan8.js"
+    },
+    {
+      "name": "云盘资源网 | PAN",
+      "type": 3,
+      "api": "csp_yunpanres",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/yunpanres.js"
+    },
+    {
+      "name": "兩個BT",
+      "type": 3,
+      "api": "csp_ys_bttwo",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/bttwo.js"
+    },
+    {
+      "name": "农民影视",
+      "type": 3,
+      "api": "csp_wwgz",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/wwgz.js"
+    },
+    {
+      "name": "在线之家",
+      "type": 3,
+      "api": "csp_Zxzj",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/ys_zxzj.js"
+    },
+    {
+      "name": "小紅影視",
+      "type": 3,
+      "api": "csp_xiaohys",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/xiaohys.js"
+    },
+    {
+      "name": "斗魚",
+      "type": 3,
+      "api": "csp_douyu",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/douyu.js"
+    },
+    {
+      "name": "木偶 | PAN",
+      "type": 3,
+      "api": "csp_muou",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/muou.js"
+    },
+    {
+      "name": "桃花族",
+      "type": 3,
+      "api": "csp_taohuazu",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/taohuazu.js"
+    },
+    {
+      "name": "欧哥 | PAN",
+      "type": 3,
+      "api": "csp_ouge",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/ouge.js"
+    },
+    {
+      "name": "玩偶哥哥 | PAN",
+      "type": 3,
+      "api": "csp_wogg",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/wogg.js"
+    },
+    {
+      "name": "短劇天堂",
+      "type": 3,
+      "api": "csp_duanjutt",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/duanjutt.js"
+    },
+    {
+      "name": "絕對影視",
+      "type": 3,
+      "api": "csp_jdys",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/jdys.js"
+    },
+    {
+      "name": "红果短剧",
+      "type": 3,
+      "api": "csp_fk_fqdj",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/fqdj.js"
+    },
+    {
+      "name": "花都影視",
+      "type": 3,
+      "api": "csp_hdys",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/hdys.js"
+    },
+    {
+      "name": "蜡笔盘 | PAN",
+      "type": 3,
+      "api": "csp_labi",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/labipan.js"
+    },
+    {
+      "name": "雷鲸 | PAN",
+      "type": 3,
+      "api": "csp_leijing",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/leijing.js"
+    },
+    {
+      "name": "韓劇看看",
+      "type": 3,
+      "api": "csp_hjkk",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/hjkk.js"
+    },
+    {
+      "name": "默认分组",
+      "type": 3,
+      "api": "csp_fk_czzy",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/fk_czzy.js"
+    },
+    {
+      "name": "默认分组",
+      "type": 3,
+      "api": "csp_fk_guanying",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/guanying.js"
+    },
+    {
+      "name": "默认分组",
+      "type": 3,
+      "api": "csp_ys_czzy",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/ys_czzy.js"
+    },
+    {
+      "name": "默认分组",
+      "type": 3,
+      "api": "csp_ys_yunpan8",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/ys_yunpan8.js"
+    },
+    {
+      "name": "Hanime1",
+      "type": 3,
+      "api": "csp_Hanime1",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/fk_hanime.js"
+    },
+    {
+      "name": "Hanime1",
+      "type": 3,
+      "api": "csp_Hanime1_ys",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/ys_hanime.js"
+    },
+    {
+      "name": "MISSAV",
+      "type": 3,
+      "api": "csp_miss",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/missav.js"
+    },
+    {
+      "name": "NO視頻",
+      "type": 3,
+      "api": "csp_novipnoad",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/novipnoad.js"
+    },
+    {
+      "name": "SeedHub | PAN",
+      "type": 3,
+      "api": "csp_seedhub",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/seedhub.js"
+    },
+    {
+      "name": "SpankBang",
+      "type": 3,
+      "api": "csp_SpankBang",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/SpankBang.js"
+    },
+    {
+      "name": "SupJav",
+      "type": 3,
+      "api": "csp_SupJav",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/SupJav.js"
+    },
+    {
+      "name": "biu | 91",
+      "type": 3,
+      "api": "csp_biu_91",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/91_vod_xptv.js"
+    },
+    {
+      "name": "biu | ONE",
+      "type": 3,
+      "api": "csp_biu_one",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/one.js"
+    },
+    {
+      "name": "biu | javdb",
+      "type": 3,
+      "api": "csp_bou_javdb",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/javdb_vod_xptv.js"
+    },
+    {
+      "name": "biu | ph_gay",
+      "type": 3,
+      "api": "csp_biu_ph_gay",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/ph_vod_gay.js"
+    },
+    {
+      "name": "biu | pornhub",
+      "type": 3,
+      "api": "csp_biu_ph",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/ph_vod_xptv.js"
+    },
+    {
+      "name": "biu | xhamster",
+      "type": 3,
+      "api": "csp_biu_xh",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/xh_vod_xptv.js"
+    },
+    {
+      "name": "jable",
+      "type": 3,
+      "api": "csp_jable",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/jable.js"
+    },
+    {
+      "name": "twivideo",
+      "type": 3,
+      "api": "csp_twivideo",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/twivideo.js"
+    },
+    {
+      "name": "天天影視",
+      "type": 3,
+      "api": "csp_tiantian",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/tiantian.js"
+    },
+    {
+      "name": "愛壹帆",
+      "type": 3,
+      "api": "csp_iyftv",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/iyftv.js"
+    },
+    {
+      "name": "星芽短劇",
+      "type": 3,
+      "api": "csp_xingya",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/xingya.js"
+    },
+    {
+      "name": "欧乐🪜",
+      "type": 3,
+      "api": "csp_Olevod",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/ole.js"
+    },
+    {
+      "name": "燒火電影",
+      "type": 3,
+      "api": "csp_saohuo",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/saohuo.js"
+    },
+    {
+      "name": "默认分组",
+      "type": 3,
+      "api": "csp_ys_ppxys",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/ppxys.js"
+    },
+    {
+      "name": "默认分组",
+      "type": 3,
+      "api": "csp_ys_rrmj",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/rrmj.js"
+    },
+    {
+      "name": "默认分组",
+      "type": 3,
+      "api": "csp_ys_wobg",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/wobg.js"
+    }
+  ]
+}
