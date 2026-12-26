@@ -11,6 +11,16 @@
       "api": "https://155api.com/api.php/provide/vod/"
     },
     {
+      "name": "360|点播",
+      "type": 1,
+      "api": "https://360zy.com/api.php/provide/vod/"
+    },
+    {
+      "name": "360资源",
+      "type": 1,
+      "api": "https://360zy5.com/api.php/provide/vod/"
+    },
+    {
       "name": "360资源(镜像)",
       "type": 1,
       "api": "https://360zyzz.com/api.php/provide/vod/"
@@ -146,6 +156,11 @@
       "api": "https://api.juliang.live/api/provide/vod/"
     },
     {
+      "name": "影视 | 非凡[直连]",
+      "type": 1,
+      "api": "http://ffzy.tv/api.php/provide/vod/"
+    },
+    {
       "name": "新4K采集",
       "type": 1,
       "api": "http://cmsyun2.qijiyun.vip/api.php/provide/vod/"
@@ -239,6 +254,11 @@
       "name": "滴滴",
       "type": 1,
       "api": "https://api.ddapi.cc/api.php/provide/vod/"
+    },
+    {
+      "name": "爱奇艺资源站",
+      "type": 1,
+      "api": "https://iqiyizyapi.com/api.php/provide/vod/"
     },
     {
       "name": "玉兔资源|AV",
@@ -414,6 +434,11 @@
       "name": "非凡资源",
       "type": 1,
       "api": "https://api.ffzyapi.com/api.php/provide/vod/"
+    },
+    {
+      "name": "非凡资源",
+      "type": 1,
+      "api": "http://ffzy1.tv/api.php/provide/vod/"
     },
     {
       "name": "飞飞资源",
@@ -749,6 +774,12 @@
       "type": 3,
       "api": "csp_hdys",
       "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/hdys.js"
+    },
+    {
+      "name": "蜡笔盘 | PAN",
+      "type": 3,
+      "api": "csp_labi",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/labipan.js"
     },
     {
       "name": "追光影视",

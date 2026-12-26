@@ -1,12 +1,12 @@
 # XPTV 订阅构建报告
 
-- 更新时间: 2026-12-25 19:00 (Asia/Shanghai)
+- 更新时间: 2026-12-26 06:39 (Asia/Shanghai)
 - 主订阅: `https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/subscription.json`
 - 国内直连: `https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/subscription-cn.json`
 - CDN 版: `https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/subscription-cdn.json`
 - 严格联通版: `https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/subscription-strict.json`
-- 实际写入: 232 个站点 (CMS 112 + JS 120)
-- 严格联通版: 173 个站点 (CMS 搜索可用 96 + JS 目标站有响应 77)
+- 实际写入: 234 个站点 (CMS 114 + JS 120)
+- 严格联通版: 179 个站点 (CMS 搜索可用 101 + JS 目标站有响应 78)
 - 镜像脚本: `xptv/js/` 共 120 个，语法校验通过 120 个
 - 主订阅 ext 抽样: 本地镜像 OK | 远端 OK
 
@@ -16,12 +16,12 @@
 | --- | --- | --- |
 | fangkuia/XPTV | OK | 19 / 440 |
 | Yswag/xptv-extensions | OK | 7 / 42 |
-| 本仓库 sources.json (只读) | OK | 1 / 78 |
+| 本仓库 sources.json (只读) | OK | 1 / 80 |
 
 ## JS 目标站探测分布
 
-- HTTP200: 50
-- FAIL: 25
+- HTTP200: 51
+- FAIL: 24
 - NOSITE: 18
 - HTTP403: 16
 - HTTP404: 8
@@ -32,6 +32,8 @@
 
 - 1080资源库 — `https://api.1080zyku.com/inc/api_mac10.php/`
 - 155 — `https://155api.com/api.php/provide/vod/`
+- 360|点播 — `https://360zy.com/api.php/provide/vod/`
+- 360资源 — `https://360zy5.com/api.php/provide/vod/`
 - 360资源(镜像) — `https://360zyzz.com/api.php/provide/vod/`
 - 91md|AV — `https://91md.me/api.php/provide/vod/from/mdm3u8/`
 - 91麻豆|AV — `https://91md.me/api.php/provide/vod/`
@@ -59,6 +61,7 @@
 - 小鸡资源站 — `https://api.xiaojizy.live/provide/vod/`
 - 巨量┃资源 — `http://caiji.jjzyapi.com/api.php/provide/vod/`
 - 巨量资源 — `https://api.juliang.live/api/provide/vod/`
+- 影视 | 非凡[直连] — `http://ffzy.tv/api.php/provide/vod/`
 - 新4K采集 — `http://cmsyun2.qijiyun.vip/api.php/provide/vod/`
 - 新极品资源站 — `https://jipinvip1.com/api.php/provide/vod/`
 - 新浪|点播 — `https://api.xinlangapi.com/xinlangapi.php/provide/vod/`
@@ -78,6 +81,7 @@
 - 母鸡资源(主站) — `https://mujiziyuan.com/api.php/provide/vod/`
 - 母鸡资源(镜像) — `https://mujiziyuan01.com/api.php/provide/vod/`
 - 滴滴 — `https://api.ddapi.cc/api.php/provide/vod/`
+- 爱奇艺资源站 — `https://iqiyizyapi.com/api.php/provide/vod/`
 - 玉兔资源|AV — `https://apiyutu.com/api.php/provide/vod/`
 - 电影天堂 — `http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/json/`
 - 番号资源|AV — `http://fhapi9.com/api.php/provide/vod/`
@@ -113,6 +117,7 @@
 - 金鹰资源 — `https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/json/`
 - 非凡|点播 — `http://cj.ffzyapi.com/api.php/provide/vod/`
 - 非凡资源 — `https://api.ffzyapi.com/api.php/provide/vod/`
+- 非凡资源 — `http://ffzy1.tv/api.php/provide/vod/`
 - 飞飞资源 — `https://ffzy5.tv/api.php/provide/vod/`
 - 高清资源 — `https://api.yzzy-api.com/inc/apijson.php/`
 - 魔都|点播 — `https://caiji.moduapi.cc/api.php/provide/vod/`
@@ -129,15 +134,12 @@
 
 ## 仅连通的 CMS 接口
 
-- 360|点播 — `https://360zy.com/api.php/provide/vod/`
-- 360资源 — `https://360zy5.com/api.php/provide/vod/`
 - 丫丫|点播 — `https://cj.yayazy.net/api.php/provide/vod/`
 - 天涯影视资源站 — `https://tyyszyapi.com/api.php/provide/vod/`
 - 天涯资源 — `https://tyyszy.com/api.php/provide/vod/`
 - 奥斯卡资源|AV — `https://aosikazy.com/api.php/provide/vod/`
 - 奶香香|AV — `https://Naixxzy.com/api.php/provide/vod/`
 - 樱花|点播 — `https://m3u8.apiyhzy.com/api.php/provide/vod/`
-- 爱奇艺资源站 — `https://iqiyizyapi.com/api.php/provide/vod/`
 - 牛牛|点播 — `https://api.niuniuzy.me/api.php/provide/vod/`
 - 索尼|点播 — `https://suoniapi.com/api.php/provide/vod/`
 - 索尼采集站 — `https://suonizy.net/api.php/provide/vod/`
