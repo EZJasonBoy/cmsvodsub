@@ -1,9 +1,9 @@
 # CMSPlayer 订阅源构建报告
 
-- 更新时间: 2026-12-25 18:47 (Asia/Shanghai)
+- 更新时间: 2026-12-26 06:05 (Asia/Shanghai)
 - 订阅地址: `https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/sources.json`
-- 候选接口: 142 | 搜索可用: **97** | 仅连通: 13 | 不可用: 32
-- 实际写入: 110 条
+- 候选接口: 142 | 搜索可用: **99** | 仅连通: 13 | 不可用: 30
+- 实际写入: 112 条
 
 ## 上游状态
 
@@ -15,7 +15,7 @@
 | WDXwang/maccms-source-checker (libretv) | OK | 38 |
 | allvinhsw/tvbox-vod (vod) | OK | 23 |
 | allvinhsw/tvbox-vod (vod_all) | OK | 45 |
-| loloshilele/libretv-sources | OK | 44 |
+| loloshilele/libretv-sources | OK | 45 |
 | erxuw196/libretv-sources | OK | 62 |
 | xinyicang/xinyi-box | OK | 0 |
 | haojun19980728-prog/libretv-source-list | OK | 39 |
@@ -53,6 +53,7 @@
 - 小鸡资源站 — `https://api.xiaojizy.live/provide/vod/`
 - 巨量┃资源 — `http://caiji.jjzyapi.com/api.php/provide/vod/`
 - 巨量资源 — `https://api.juliang.live/api/provide/vod/`
+- 影视 | 非凡[直连] — `http://ffzy.tv/api.php/provide/vod/`
 - 新4K采集 — `http://cmsyun2.qijiyun.vip/api.php/provide/vod/`
 - 新极品资源站 — `https://jipinvip1.com/api.php/provide/vod/`
 - 新浪资源 — `https://api.xinlangapi.com/xinlangapi.php/provide/vod/`
@@ -108,6 +109,7 @@
 - 金鹰资源 — `https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/json/`
 - 非凡资源 — `https://api.ffzyapi.com/api.php/provide/vod/`
 - 非凡资源 — `https://cj.ffzyapi.com/api.php/provide/vod/`
+- 非凡资源 — `http://ffzy1.tv/api.php/provide/vod/`
 - 飞飞资源 — `https://ffzy5.tv/api.php/provide/vod/`
 - 高清资源 — `https://api.yzzy-api.com/inc/apijson.php/`
 - 魔都|点播 — `https://caiji.moduapi.cc/api.php/provide/vod/`
