@@ -674,6 +674,12 @@
       "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/bttwo.js"
     },
     {
+      "name": "农民影视",
+      "type": 3,
+      "api": "csp_wwgz",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/wwgz.js"
+    },
+    {
       "name": "在线之家",
       "type": 3,
       "api": "csp_Zxzj",
@@ -770,12 +776,6 @@
       "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/rou.js"
     },
     {
-      "name": "花都影視",
-      "type": 3,
-      "api": "csp_hdys",
-      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/hdys.js"
-    },
-    {
       "name": "蜡笔盘 | PAN",
       "type": 3,
       "api": "csp_labi",
@@ -810,6 +810,12 @@
       "type": 3,
       "api": "csp_fk_guanying",
       "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/guanying.js"
+    },
+    {
+      "name": "默认分组",
+      "type": 3,
+      "api": "csp_ys_yunpan8",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/ys_yunpan8.js"
     },
     {
       "name": "4k-av",
@@ -948,6 +954,12 @@
       "type": 3,
       "api": "csp_wogg",
       "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/wogg.js"
+    },
+    {
+      "name": "花都影視",
+      "type": 3,
+      "api": "csp_hdys",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/hdys.js"
     },
     {
       "name": "默认分组",
