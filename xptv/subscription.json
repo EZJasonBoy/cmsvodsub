@@ -11,6 +11,16 @@
       "api": "https://155api.com/api.php/provide/vod/"
     },
     {
+      "name": "360|点播",
+      "type": 1,
+      "api": "https://360zy.com/api.php/provide/vod/"
+    },
+    {
+      "name": "360资源",
+      "type": 1,
+      "api": "https://360zy5.com/api.php/provide/vod/"
+    },
+    {
       "name": "360资源(镜像)",
       "type": 1,
       "api": "https://360zyzz.com/api.php/provide/vod/"
@@ -76,6 +86,11 @@
       "api": "http://jinyingzy.com/provide/vod/"
     },
     {
+      "name": "wujinapi无尽",
+      "type": 1,
+      "api": "https://api.wujinapi.cc/api.php/provide/vod/"
+    },
+    {
       "name": "乐播资源站",
       "type": 1,
       "api": "https://lbapi9.com/api.php/provide/vod/"
@@ -126,11 +141,6 @@
       "api": "https://cj.rycjapi.com/api.php/provide/vod/"
     },
     {
-      "name": "小鸡资源站",
-      "type": 1,
-      "api": "https://api.xiaojizy.live/provide/vod/"
-    },
-    {
       "name": "巨量┃资源",
       "type": 1,
       "api": "http://caiji.jjzyapi.com/api.php/provide/vod/"
@@ -164,6 +174,16 @@
       "name": "无尽|点播",
       "type": 1,
       "api": "https://api.wujinapi.com/api.php/provide/vod/"
+    },
+    {
+      "name": "无尽资源",
+      "type": 1,
+      "api": "https://api.wujinapi.net/api.php/provide/vod/"
+    },
+    {
+      "name": "无尽采集2",
+      "type": 1,
+      "api": "https://api.wujinapi.me/api.php/provide/vod/"
     },
     {
       "name": "暴风|点播",
@@ -226,9 +246,9 @@
       "api": "https://mujiziyuan01.com/api.php/provide/vod/"
     },
     {
-      "name": "滴滴",
+      "name": "爱奇艺资源站",
       "type": 1,
-      "api": "https://api.ddapi.cc/api.php/provide/vod/"
+      "api": "https://iqiyizyapi.com/api.php/provide/vod/"
     },
     {
       "name": "玉兔资源|AV",
@@ -476,21 +496,6 @@
       "api": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json/"
     },
     {
-      "name": "360|点播",
-      "type": 1,
-      "api": "https://360zy.com/api.php/provide/vod/"
-    },
-    {
-      "name": "360资源",
-      "type": 1,
-      "api": "https://360zy5.com/api.php/provide/vod/"
-    },
-    {
-      "name": "wujinapi无尽",
-      "type": 1,
-      "api": "https://api.wujinapi.cc/api.php/provide/vod/"
-    },
-    {
       "name": "丫丫|点播",
       "type": 1,
       "api": "https://cj.yayazy.net/api.php/provide/vod/"
@@ -516,24 +521,9 @@
       "api": "https://Naixxzy.com/api.php/provide/vod/"
     },
     {
-      "name": "无尽资源",
-      "type": 1,
-      "api": "https://api.wujinapi.net/api.php/provide/vod/"
-    },
-    {
-      "name": "无尽采集2",
-      "type": 1,
-      "api": "https://api.wujinapi.me/api.php/provide/vod/"
-    },
-    {
       "name": "樱花|点播",
       "type": 1,
       "api": "https://m3u8.apiyhzy.com/api.php/provide/vod/"
-    },
-    {
-      "name": "爱奇艺资源站",
-      "type": 1,
-      "api": "https://iqiyizyapi.com/api.php/provide/vod/"
     },
     {
       "name": "牛牛|点播",
@@ -617,12 +607,6 @@
       "type": 3,
       "api": "csp_miss",
       "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/missav.js"
-    },
-    {
-      "name": "Pornhub",
-      "type": 3,
-      "api": "csp_pornhub",
-      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/pornhub.js"
     },
     {
       "name": "TG搜 | PAN",
@@ -737,18 +721,6 @@
       "type": 3,
       "api": "csp_ys_bttwo",
       "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/bttwo.js"
-    },
-    {
-      "name": "在线之家",
-      "type": 3,
-      "api": "csp_Zxzj",
-      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/fk_zxzj.js"
-    },
-    {
-      "name": "在线之家",
-      "type": 3,
-      "api": "csp_Zxzj_ys",
-      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/ys_zxzj.js"
     },
     {
       "name": "多多影音 | PAN",
@@ -899,6 +871,12 @@
       "type": 3,
       "api": "csp_novipnoad",
       "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/novipnoad.js"
+    },
+    {
+      "name": "Pornhub",
+      "type": 3,
+      "api": "csp_pornhub",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/pornhub.js"
     },
     {
       "name": "SeedHub | PAN",
@@ -1217,6 +1195,18 @@
       "type": 3,
       "api": "csp_aowu",
       "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/aowu.js"
+    },
+    {
+      "name": "在线之家",
+      "type": 3,
+      "api": "csp_Zxzj",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/fk_zxzj.js"
+    },
+    {
+      "name": "在线之家",
+      "type": 3,
+      "api": "csp_Zxzj_ys",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/ys_zxzj.js"
     },
     {
       "name": "天天影視",
