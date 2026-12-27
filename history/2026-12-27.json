@@ -130,11 +130,6 @@
     "note": "2026-12-27 实测OK(搜索可用)"
   },
   {
-    "name": "小鸡资源站",
-    "api": "https://api.xiaojizy.live/provide/vod/",
-    "note": "2026-12-27 实测OK(搜索可用)"
-  },
-  {
     "name": "巨量┃资源",
     "api": "http://caiji.jjzyapi.com/api.php/provide/vod/",
     "note": "2026-12-27 实测OK(搜索可用)"
