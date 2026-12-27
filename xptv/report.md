@@ -1,12 +1,12 @@
 # XPTV 订阅构建报告
 
-- 更新时间: 2026-12-26 17:50 (Asia/Shanghai)
+- 更新时间: 2026-12-27 06:34 (Asia/Shanghai)
 - 主订阅: `https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/subscription.json`
 - 国内直连: `https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/subscription-cn.json`
 - CDN 版: `https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/subscription-cdn.json`
 - 严格联通版: `https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/subscription-strict.json`
 - 实际写入: 234 个站点 (CMS 114 + JS 120)
-- 严格联通版: 181 个站点 (CMS 搜索可用 101 + JS 目标站有响应 80)
+- 严格联通版: 174 个站点 (CMS 搜索可用 95 + JS 目标站有响应 79)
 - 镜像脚本: `xptv/js/` 共 120 个，语法校验通过 120 个
 - 主订阅 ext 抽样: 本地镜像 OK | 远端 OK
 
@@ -20,8 +20,8 @@
 
 ## JS 目标站探测分布
 
-- HTTP200: 52
-- FAIL: 22
+- HTTP200: 51
+- FAIL: 23
 - NOSITE: 18
 - HTTP403: 17
 - HTTP404: 8
@@ -32,8 +32,6 @@
 
 - 1080资源库 — `https://api.1080zyku.com/inc/api_mac10.php/`
 - 155 — `https://155api.com/api.php/provide/vod/`
-- 360|点播 — `https://360zy.com/api.php/provide/vod/`
-- 360资源 — `https://360zy5.com/api.php/provide/vod/`
 - 360资源(镜像) — `https://360zyzz.com/api.php/provide/vod/`
 - 91md|AV — `https://91md.me/api.php/provide/vod/from/mdm3u8/`
 - 91麻豆|AV — `https://91md.me/api.php/provide/vod/`
@@ -47,7 +45,6 @@
 - ikun|点播 — `https://ikunzyapi.com/api.php/provide/vod/`
 - itv_03 — `https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/`
 - jinyingzy金鹰 — `http://jinyingzy.com/provide/vod/`
-- wujinapi无尽 — `https://api.wujinapi.cc/api.php/provide/vod/`
 - 乐播资源站 — `https://lbapi9.com/api.php/provide/vod/`
 - 优质┃采集 — `https://api.yyzy-tv.vip/inc/apijson.php/`
 - 光速资源 — `https://api.guangsuapi.com/api.php/provide/vod/`
@@ -66,8 +63,6 @@
 - 新极品资源站 — `https://jipinvip1.com/api.php/provide/vod/`
 - 新浪|点播 — `https://api.xinlangapi.com/xinlangapi.php/provide/vod/`
 - 无尽|点播 — `https://api.wujinapi.com/api.php/provide/vod/`
-- 无尽资源 — `https://api.wujinapi.net/api.php/provide/vod/`
-- 无尽采集2 — `https://api.wujinapi.me/api.php/provide/vod/`
 - 暴风|点播 — `https://bfzyapi.com/api.php/provide/vod/`
 - 暴风┃镜像 — `https://bfzy2.tv/api.php/provide/vod/`
 - 最大|点播 — `http://zuidazy.me/api.php/provide/vod/`
@@ -81,7 +76,6 @@
 - 母鸡资源(主站) — `https://mujiziyuan.com/api.php/provide/vod/`
 - 母鸡资源(镜像) — `https://mujiziyuan01.com/api.php/provide/vod/`
 - 滴滴 — `https://api.ddapi.cc/api.php/provide/vod/`
-- 爱奇艺资源站 — `https://iqiyizyapi.com/api.php/provide/vod/`
 - 玉兔资源|AV — `https://apiyutu.com/api.php/provide/vod/`
 - 电影天堂 — `http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/json/`
 - 番号资源|AV — `http://fhapi9.com/api.php/provide/vod/`
@@ -134,12 +128,18 @@
 
 ## 仅连通的 CMS 接口
 
+- 360|点播 — `https://360zy.com/api.php/provide/vod/`
+- 360资源 — `https://360zy5.com/api.php/provide/vod/`
+- wujinapi无尽 — `https://api.wujinapi.cc/api.php/provide/vod/`
 - 丫丫|点播 — `https://cj.yayazy.net/api.php/provide/vod/`
 - 天涯影视资源站 — `https://tyyszyapi.com/api.php/provide/vod/`
 - 天涯资源 — `https://tyyszy.com/api.php/provide/vod/`
 - 奥斯卡资源|AV — `https://aosikazy.com/api.php/provide/vod/`
 - 奶香香|AV — `https://Naixxzy.com/api.php/provide/vod/`
+- 无尽资源 — `https://api.wujinapi.net/api.php/provide/vod/`
+- 无尽采集2 — `https://api.wujinapi.me/api.php/provide/vod/`
 - 樱花|点播 — `https://m3u8.apiyhzy.com/api.php/provide/vod/`
+- 爱奇艺资源站 — `https://iqiyizyapi.com/api.php/provide/vod/`
 - 牛牛|点播 — `https://api.niuniuzy.me/api.php/provide/vod/`
 - 索尼|点播 — `https://suoniapi.com/api.php/provide/vod/`
 - 索尼采集站 — `https://suonizy.net/api.php/provide/vod/`
