@@ -1,6 +1,6 @@
 # CMSPlayer 订阅源构建报告
 
-- 更新时间: 2026-12-26 17:43 (Asia/Shanghai)
+- 更新时间: 2026-12-27 05:56 (Asia/Shanghai)
 - 订阅地址: `https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/sources.json`
 - 候选接口: 142 | 搜索可用: **99** | 仅连通: 13 | 不可用: 30
 - 实际写入: 112 条
@@ -15,7 +15,7 @@
 | WDXwang/maccms-source-checker (libretv) | OK | 38 |
 | allvinhsw/tvbox-vod (vod) | OK | 23 |
 | allvinhsw/tvbox-vod (vod_all) | OK | 45 |
-| loloshilele/libretv-sources | OK | 44 |
+| loloshilele/libretv-sources | OK | 45 |
 | erxuw196/libretv-sources | OK | 62 |
 | xinyicang/xinyi-box | OK | 0 |
 | haojun19980728-prog/libretv-source-list | OK | 39 |
