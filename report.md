@@ -1,21 +1,21 @@
 # CMSPlayer 订阅源构建报告
 
-- 更新时间: 2026-12-28 06:50 (Asia/Shanghai)
+- 更新时间: 2026-12-28 22:36 (Asia/Shanghai)
 - 订阅地址: `https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/sources.json`
-- 候选接口: 142 | 搜索可用: **97** | 仅连通: 13 | 不可用: 32
-- 实际写入: 110 条
+- 候选接口: 142 | 搜索可用: **98** | 仅连通: 13 | 不可用: 31
+- 实际写入: 111 条
 
 ## 上游状态
 
 | 上游 | 状态 | 提取条数 |
 | --- | --- | --- |
 | seed.json | OK | 55 |
-| 上一版 sources.json | OK | 111 |
-| WDXwang/maccms-source-checker (tvbox) | OK | 41 |
-| WDXwang/maccms-source-checker (libretv) | OK | 41 |
+| 上一版 sources.json | OK | 110 |
+| WDXwang/maccms-source-checker (tvbox) | OK | 40 |
+| WDXwang/maccms-source-checker (libretv) | OK | 40 |
 | allvinhsw/tvbox-vod (vod) | OK | 23 |
 | allvinhsw/tvbox-vod (vod_all) | OK | 45 |
-| loloshilele/libretv-sources | OK | 44 |
+| loloshilele/libretv-sources | OK | 45 |
 | erxuw196/libretv-sources | OK | 62 |
 | xinyicang/xinyi-box | OK | 0 |
 | haojun19980728-prog/libretv-source-list | OK | 39 |
@@ -55,7 +55,6 @@
 - 巨量资源 — `https://api.juliang.live/api/provide/vod/`
 - 影视 | 非凡[直连] — `http://ffzy.tv/api.php/provide/vod/`
 - 新4K采集 — `http://cmsyun2.qijiyun.vip/api.php/provide/vod/`
-- 新极品资源站 — `https://jipinvip1.com/api.php/provide/vod/`
 - 新浪资源 — `https://api.xinlangapi.com/xinlangapi.php/provide/vod/`
 - 无尽资源 — `https://api.wujinapi.com/api.php/provide/vod/`
 - 无尽资源 — `https://api.wujinapi.net/api.php/provide/vod/`
@@ -72,6 +71,7 @@
 - 母鸡资源 — `https://mujiziyuan00.com/api.php/provide/vod/`
 - 母鸡资源(主站) — `https://mujiziyuan.com/api.php/provide/vod/`
 - 母鸡资源(镜像) — `https://mujiziyuan01.com/api.php/provide/vod/`
+- 滴滴 — `https://api.ddapi.cc/api.php/provide/vod/`
 - 爱奇艺资源站 — `https://iqiyizyapi.com/api.php/provide/vod/`
 - 玉兔 — `https://apiyutu.com/api.php/provide/vod/`
 - 电影天堂 — `http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/json/`
@@ -87,6 +87,7 @@
 - 红牛资源③ — `https://www.hongniuzy3.com/api.php/provide/vod/`
 - 红牛资源站 — `http://hongniuzy2.com/api.php/provide/vod/`
 - 老色逼 — `https://apilsbzy1.com/api.php/provide/vod/`
+- 艾旦影视 — `https://lovedan.net/api.php/provide/vod/`
 - 虎牙 — `https://www.huyaapi.com/api.php/provide/vod/from/hym3u8/`
 - 虎牙┃资源 — `https://huyazy.net/api.php/provide/vod/`
 - 虎牙资源 — `https://www.huyaapi.com/api.php/provide/vod/`

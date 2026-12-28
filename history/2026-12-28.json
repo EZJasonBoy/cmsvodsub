@@ -155,11 +155,6 @@
     "note": "2026-12-28 实测OK(搜索可用)"
   },
   {
-    "name": "新极品资源站",
-    "api": "https://jipinvip1.com/api.php/provide/vod/",
-    "note": "2026-12-28 实测OK(搜索可用)"
-  },
-  {
     "name": "新浪资源",
     "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/",
     "note": "2026-12-28 实测OK(搜索可用)"
@@ -240,6 +235,11 @@
     "note": "2026-12-28 实测OK(搜索可用)"
   },
   {
+    "name": "滴滴",
+    "api": "https://api.ddapi.cc/api.php/provide/vod/",
+    "note": "2026-12-28 实测OK(搜索可用)"
+  },
+  {
     "name": "爱奇艺资源站",
     "api": "https://iqiyizyapi.com/api.php/provide/vod/",
     "note": "2026-12-28 实测OK(搜索可用)"
@@ -312,6 +312,11 @@
   {
     "name": "老色逼",
     "api": "https://apilsbzy1.com/api.php/provide/vod/",
+    "note": "2026-12-28 实测OK(搜索可用)"
+  },
+  {
+    "name": "艾旦影视",
+    "api": "https://lovedan.net/api.php/provide/vod/",
     "note": "2026-12-28 实测OK(搜索可用)"
   },
   {
