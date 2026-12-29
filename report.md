@@ -1,18 +1,18 @@
 # CMSPlayer 订阅源构建报告
 
-- 更新时间: 2026-12-29 07:18 (Asia/Shanghai)
+- 更新时间: 2026-12-29 20:04 (Asia/Shanghai)
 - 订阅地址: `https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/sources.json`
-- 候选接口: 141 | 搜索可用: **96** | 仅连通: 14 | 不可用: 31
-- 实际写入: 110 条
+- 候选接口: 142 | 搜索可用: **98** | 仅连通: 13 | 不可用: 31
+- 实际写入: 111 条
 
 ## 上游状态
 
 | 上游 | 状态 | 提取条数 |
 | --- | --- | --- |
 | seed.json | OK | 55 |
-| 上一版 sources.json | OK | 111 |
-| WDXwang/maccms-source-checker (tvbox) | OK | 40 |
-| WDXwang/maccms-source-checker (libretv) | OK | 40 |
+| 上一版 sources.json | OK | 110 |
+| WDXwang/maccms-source-checker (tvbox) | OK | 35 |
+| WDXwang/maccms-source-checker (libretv) | OK | 35 |
 | allvinhsw/tvbox-vod (vod) | OK | 23 |
 | allvinhsw/tvbox-vod (vod_all) | OK | 45 |
 | loloshilele/libretv-sources | OK | 44 |
@@ -50,10 +50,12 @@
 - 天堂 — `http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8/`
 - 天堂┃弹幕 — `http://dyttzy5.tv/api.php/provide/vod/`
 - 如意资源 — `https://cj.rycjapi.com/api.php/provide/vod/`
+- 小鸡资源站 — `https://api.xiaojizy.live/provide/vod/`
 - 巨量┃资源 — `http://caiji.jjzyapi.com/api.php/provide/vod/`
 - 巨量资源 — `https://api.juliang.live/api/provide/vod/`
 - 影视 | 非凡[直连] — `http://ffzy.tv/api.php/provide/vod/`
 - 新4K采集 — `http://cmsyun2.qijiyun.vip/api.php/provide/vod/`
+- 新极品资源站 — `https://jipinvip1.com/api.php/provide/vod/`
 - 新浪资源 — `https://api.xinlangapi.com/xinlangapi.php/provide/vod/`
 - 无尽资源 — `https://api.wujinapi.com/api.php/provide/vod/`
 - 无尽资源 — `https://api.wujinapi.net/api.php/provide/vod/`
@@ -128,7 +130,6 @@
 - 天涯资源 — `https://tyyszy.com/api.php/provide/vod/`
 - 奥斯卡资源站 — `https://aosikazy.com/api.php/provide/vod/`
 - 奶香香资源站 — `https://naixxzy.com/api.php/provide/vod/`
-- 小鸡资源站 — `https://api.xiaojizy.live/provide/vod/`
 - 樱花|点播 — `https://m3u8.apiyhzy.com/api.php/provide/vod/`
 - 牛牛|点播 — `https://api.niuniuzy.me/api.php/provide/vod/`
 - 索尼资源 — `https://suoniapi.com/api.php/provide/vod/`

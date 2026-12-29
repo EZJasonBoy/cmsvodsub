@@ -130,6 +130,11 @@
     "note": "2026-12-29 实测OK(搜索可用)"
   },
   {
+    "name": "小鸡资源站",
+    "api": "https://api.xiaojizy.live/provide/vod/",
+    "note": "2026-12-29 实测OK(搜索可用)"
+  },
+  {
     "name": "巨量┃资源",
     "api": "http://caiji.jjzyapi.com/api.php/provide/vod/",
     "note": "2026-12-29 实测OK(搜索可用)"
@@ -147,6 +152,11 @@
   {
     "name": "新4K采集",
     "api": "http://cmsyun2.qijiyun.vip/api.php/provide/vod/",
+    "note": "2026-12-29 实测OK(搜索可用)"
+  },
+  {
+    "name": "新极品资源站",
+    "api": "https://jipinvip1.com/api.php/provide/vod/",
     "note": "2026-12-29 实测OK(搜索可用)"
   },
   {
@@ -502,11 +512,6 @@
   {
     "name": "奶香香资源站",
     "api": "https://naixxzy.com/api.php/provide/vod/",
-    "note": "2026-12-29 连通OK"
-  },
-  {
-    "name": "小鸡资源站",
-    "api": "https://api.xiaojizy.live/provide/vod/",
     "note": "2026-12-29 连通OK"
   },
   {
