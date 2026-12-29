@@ -326,11 +326,6 @@
       "api": "https://apilsbzy1.com/api.php/provide/vod/"
     },
     {
-      "name": "艾旦影视",
-      "type": 1,
-      "api": "https://lovedan.net/api.php/provide/vod/"
-    },
-    {
       "name": "虎牙",
       "type": 1,
       "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8/"
@@ -519,6 +514,18 @@
       "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/EXPORNTOONS.js"
     },
     {
+      "name": "Hanime1",
+      "type": 3,
+      "api": "csp_Hanime1",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/fk_hanime.js"
+    },
+    {
+      "name": "Hanime1",
+      "type": 3,
+      "api": "csp_Hanime1_ys",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/ys_hanime.js"
+    },
+    {
       "name": "JavMove",
       "type": 3,
       "api": "csp_JavMove",
@@ -543,10 +550,10 @@
       "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/libvio.js"
     },
     {
-      "name": "MISSAV",
+      "name": "Pornhub",
       "type": 3,
-      "api": "csp_miss",
-      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/missav.js"
+      "api": "csp_pornhub",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/pornhub.js"
     },
     {
       "name": "TG搜 | PAN",
@@ -565,12 +572,6 @@
       "type": 3,
       "api": "csp_Taiav",
       "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/taiav.js"
-    },
-    {
-      "name": "anfuns",
-      "type": 3,
-      "api": "csp_anfuns",
-      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/anfuns.js"
     },
     {
       "name": "anime1",
@@ -661,12 +662,6 @@
       "type": 3,
       "api": "csp_ys_bttwo",
       "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/bttwo.js"
-    },
-    {
-      "name": "农民影视",
-      "type": 3,
-      "api": "csp_wwgz",
-      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/wwgz.js"
     },
     {
       "name": "在线之家",
@@ -813,28 +808,16 @@
       "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/4kav.js"
     },
     {
-      "name": "Hanime1",
+      "name": "MISSAV",
       "type": 3,
-      "api": "csp_Hanime1",
-      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/fk_hanime.js"
-    },
-    {
-      "name": "Hanime1",
-      "type": 3,
-      "api": "csp_Hanime1_ys",
-      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/ys_hanime.js"
+      "api": "csp_miss",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/missav.js"
     },
     {
       "name": "NO視頻",
       "type": 3,
       "api": "csp_novipnoad",
       "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/novipnoad.js"
-    },
-    {
-      "name": "Pornhub",
-      "type": 3,
-      "api": "csp_pornhub",
-      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/pornhub.js"
     },
     {
       "name": "SeedHub | PAN",
@@ -859,6 +842,12 @@
       "type": 3,
       "api": "csp_fk_age",
       "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/age.js"
+    },
+    {
+      "name": "anfuns",
+      "type": 3,
+      "api": "csp_anfuns",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/anfuns.js"
     },
     {
       "name": "biu | 91",

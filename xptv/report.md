@@ -1,12 +1,12 @@
 # XPTV 订阅构建报告
 
-- 更新时间: 2026-12-28 22:58 (Asia/Shanghai)
+- 更新时间: 2026-12-29 07:41 (Asia/Shanghai)
 - 主订阅: `https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/subscription.json`
 - 国内直连: `https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/subscription-cn.json`
 - CDN 版: `https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/subscription-cdn.json`
 - 严格联通版: `https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/subscription-strict.json`
-- 实际写入: 233 个站点 (CMS 113 + JS 120)
-- 严格联通版: 180 个站点 (CMS 搜索可用 100 + JS 目标站有响应 80)
+- 实际写入: 232 个站点 (CMS 112 + JS 120)
+- 严格联通版: 178 个站点 (CMS 搜索可用 99 + JS 目标站有响应 79)
 - 镜像脚本: `xptv/js/` 共 120 个，语法校验通过 120 个
 - 主订阅 ext 抽样: 本地镜像 OK | 远端 OK
 
@@ -16,16 +16,17 @@
 | --- | --- | --- |
 | fangkuia/XPTV | OK | 19 / 440 |
 | Yswag/xptv-extensions | OK | 7 / 42 |
-| 本仓库 sources.json (只读) | OK | 1 / 79 |
+| 本仓库 sources.json (只读) | OK | 1 / 78 |
 
 ## JS 目标站探测分布
 
 - HTTP200: 51
-- FAIL: 22
-- HTTP403: 18
+- FAIL: 23
 - NOSITE: 18
+- HTTP403: 16
 - HTTP404: 8
 - HTTP503: 2
+- HTTP401: 1
 - HTTP522: 1
 
 ## 搜索可用的 CMS 接口
@@ -95,7 +96,6 @@
 - 红牛资源③ — `https://www.hongniuzy3.com/api.php/provide/vod/`
 - 红牛资源站 — `http://hongniuzy2.com/api.php/provide/vod/`
 - 老色逼资源|AV — `https://apilsbzy1.com/api.php/provide/vod/`
-- 艾旦影视 — `https://lovedan.net/api.php/provide/vod/`
 - 虎牙 — `https://www.huyaapi.com/api.php/provide/vod/from/hym3u8/`
 - 虎牙|点播 — `https://www.huyaapi.com/api.php/provide/vod/`
 - 虎牙┃资源 — `https://huyazy.net/api.php/provide/vod/`
