@@ -166,6 +166,11 @@
       "api": "http://cmsyun2.qijiyun.vip/api.php/provide/vod/"
     },
     {
+      "name": "新极品资源站",
+      "type": 1,
+      "api": "https://jipinvip1.com/api.php/provide/vod/"
+    },
+    {
       "name": "新浪|点播",
       "type": 1,
       "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/"
@@ -579,18 +584,6 @@
       "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/EXPORNTOONS.js"
     },
     {
-      "name": "Hanime1",
-      "type": 3,
-      "api": "csp_Hanime1",
-      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/fk_hanime.js"
-    },
-    {
-      "name": "Hanime1",
-      "type": 3,
-      "api": "csp_Hanime1_ys",
-      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/ys_hanime.js"
-    },
-    {
       "name": "JavMove",
       "type": 3,
       "api": "csp_JavMove",
@@ -615,6 +608,12 @@
       "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/libvio.js"
     },
     {
+      "name": "MISSAV",
+      "type": 3,
+      "api": "csp_miss",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/missav.js"
+    },
+    {
       "name": "Pornhub",
       "type": 3,
       "api": "csp_pornhub",
@@ -637,6 +636,12 @@
       "type": 3,
       "api": "csp_Taiav",
       "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/taiav.js"
+    },
+    {
+      "name": "anfuns",
+      "type": 3,
+      "api": "csp_anfuns",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/anfuns.js"
     },
     {
       "name": "anime1",
@@ -801,12 +806,6 @@
       "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/hkdoll.js"
     },
     {
-      "name": "短劇天堂",
-      "type": 3,
-      "api": "csp_duanjutt",
-      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/duanjutt.js"
-    },
-    {
       "name": "絕對影視",
       "type": 3,
       "api": "csp_jdys",
@@ -873,10 +872,16 @@
       "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/4kav.js"
     },
     {
-      "name": "MISSAV",
+      "name": "Hanime1",
       "type": 3,
-      "api": "csp_miss",
-      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/missav.js"
+      "api": "csp_Hanime1",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/fk_hanime.js"
+    },
+    {
+      "name": "Hanime1",
+      "type": 3,
+      "api": "csp_Hanime1_ys",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/ys_hanime.js"
     },
     {
       "name": "NO視頻",
@@ -907,12 +912,6 @@
       "type": 3,
       "api": "csp_fk_age",
       "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/age.js"
-    },
-    {
-      "name": "anfuns",
-      "type": 3,
-      "api": "csp_anfuns",
-      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/anfuns.js"
     },
     {
       "name": "biu | 91",
@@ -1243,6 +1242,12 @@
       "type": 3,
       "api": "csp_baipiao",
       "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/baipiao.js"
+    },
+    {
+      "name": "短劇天堂",
+      "type": 3,
+      "api": "csp_duanjutt",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/duanjutt.js"
     },
     {
       "name": "素白白影視",
