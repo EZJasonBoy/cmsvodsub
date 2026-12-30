@@ -734,6 +734,12 @@
       "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/bttwo.js"
     },
     {
+      "name": "农民影视",
+      "type": 3,
+      "api": "csp_wwgz",
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/wwgz.js"
+    },
+    {
       "name": "在线之家",
       "type": 3,
       "api": "csp_Zxzj",
@@ -1182,12 +1188,6 @@
       "type": 3,
       "api": "csp_luiqu",
       "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/liuqu.js"
-    },
-    {
-      "name": "农民影视",
-      "type": 3,
-      "api": "csp_wwgz",
-      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/wwgz.js"
     },
     {
       "name": "加藤視頻",
