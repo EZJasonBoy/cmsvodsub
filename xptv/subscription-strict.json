@@ -741,6 +741,12 @@
       "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/hkdoll.js"
     },
     {
+      "name": "短劇天堂",
+      "type": 3,
+      "api": "csp_duanjutt",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/duanjutt.js"
+    },
+    {
       "name": "絕對影視",
       "type": 3,
       "api": "csp_jdys",
