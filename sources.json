@@ -350,11 +350,6 @@
     "note": "2026-12-31 实测OK(搜索可用)"
   },
   {
-    "name": "越南资源站",
-    "api": "https://api.vnzyz.com/api.php/provide/vod/",
-    "note": "2026-12-31 实测OK(搜索可用)"
-  },
-  {
     "name": "辣椒资源站",
     "api": "https://apilj.com/api.php/provide/vod/",
     "note": "2026-12-31 实测OK(搜索可用)"
@@ -537,6 +532,11 @@
   {
     "name": "茅台资源站",
     "api": "https://mtzy5.com/api.php/provide/vod/",
+    "note": "2026-12-31 连通OK"
+  },
+  {
+    "name": "越南资源站",
+    "api": "https://api.vnzyz.com/api.php/provide/vod/",
     "note": "2026-12-31 连通OK"
   },
   {

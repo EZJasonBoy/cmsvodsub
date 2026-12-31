@@ -1,8 +1,8 @@
 # CMSPlayer 订阅源构建报告
 
-- 更新时间: 2026-12-31 06:38 (Asia/Shanghai)
+- 更新时间: 2026-12-31 19:56 (Asia/Shanghai)
 - 订阅地址: `https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/sources.json`
-- 候选接口: 142 | 搜索可用: **98** | 仅连通: 13 | 不可用: 31
+- 候选接口: 142 | 搜索可用: **97** | 仅连通: 14 | 不可用: 31
 - 实际写入: 111 条
 
 ## 上游状态
@@ -11,11 +11,11 @@
 | --- | --- | --- |
 | seed.json | OK | 55 |
 | 上一版 sources.json | OK | 111 |
-| WDXwang/maccms-source-checker (tvbox) | OK | 38 |
-| WDXwang/maccms-source-checker (libretv) | OK | 38 |
+| WDXwang/maccms-source-checker (tvbox) | OK | 28 |
+| WDXwang/maccms-source-checker (libretv) | OK | 28 |
 | allvinhsw/tvbox-vod (vod) | OK | 23 |
 | allvinhsw/tvbox-vod (vod_all) | OK | 45 |
-| loloshilele/libretv-sources | OK | 44 |
+| loloshilele/libretv-sources | OK | 43 |
 | erxuw196/libretv-sources | OK | 62 |
 | xinyicang/xinyi-box | OK | 0 |
 | haojun19980728-prog/libretv-source-list | OK | 39 |
@@ -94,7 +94,6 @@
 - 虎牙资源 — `https://huyazy.com/api.php/provide/vod/`
 - 豪华|点播 — `https://hhzyapi.com/api.php/provide/vod/`
 - 豪华资源站 — `https://haohuazy.com/api.php/provide/vod/`
-- 越南资源站 — `https://api.vnzyz.com/api.php/provide/vod/`
 - 辣椒资源站 — `https://apilj.com/api.php/provide/vod/`
 - 速博资源 — `https://subocaiji.com/api.php/provide/vod/`
 - 速播┃资源 — `https://subocj.com/api.php/provide/vod/`
@@ -135,6 +134,7 @@
 - 索尼资源 — `https://suoniapi.com/api.php/provide/vod/`
 - 索尼采集站 — `https://suonizy.net/api.php/provide/vod/`
 - 茅台资源站 — `https://mtzy5.com/api.php/provide/vod/`
+- 越南资源站 — `https://api.vnzyz.com/api.php/provide/vod/`
 - 闪电资源 — `https://sdzyapi.com/api.php/provide/vod/`
 - 魔都动漫 — `https://caiji.moduapi.cc/api.php/provide/vod/from/mdm3u8/`
 - 🎬茅台资源 — `https://caiji.maotaizy.cc/api.php/provide/vod/`
