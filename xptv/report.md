@@ -1,6 +1,6 @@
 # XPTV 订阅构建报告
 
-- 更新时间: 2026-12-30 19:54 (Asia/Shanghai)
+- 更新时间: 2026-12-31 07:21 (Asia/Shanghai)
 - 主订阅: `https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/subscription.json`
 - 国内直连: `https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/subscription-cn.json`
 - CDN 版: `https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/subscription-cdn.json`
