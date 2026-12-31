@@ -1,12 +1,12 @@
 # XPTV 订阅构建报告
 
-- 更新时间: 2026-12-31 07:21 (Asia/Shanghai)
+- 更新时间: 2026-12-31 20:13 (Asia/Shanghai)
 - 主订阅: `https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/subscription.json`
 - 国内直连: `https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/subscription-cn.json`
 - CDN 版: `https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/subscription-cdn.json`
 - 严格联通版: `https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/subscription-strict.json`
 - 实际写入: 233 个站点 (CMS 113 + JS 120)
-- 严格联通版: 180 个站点 (CMS 搜索可用 100 + JS 目标站有响应 80)
+- 严格联通版: 180 个站点 (CMS 搜索可用 99 + JS 目标站有响应 81)
 - 镜像脚本: `xptv/js/` 共 120 个，语法校验通过 120 个
 - 主订阅 ext 抽样: 本地镜像 OK | 远端 OK
 
@@ -20,12 +20,13 @@
 
 ## JS 目标站探测分布
 
-- HTTP200: 52
-- FAIL: 22
+- HTTP200: 53
+- FAIL: 21
 - NOSITE: 18
-- HTTP403: 17
+- HTTP403: 16
 - HTTP404: 8
 - HTTP503: 2
+- HTTP502: 1
 - HTTP522: 1
 
 ## 搜索可用的 CMS 接口
@@ -102,7 +103,6 @@
 - 虎牙资源 — `https://huyazy.com/api.php/provide/vod/`
 - 豪华|点播 — `https://hhzyapi.com/api.php/provide/vod`
 - 豪华资源站 — `https://haohuazy.com/api.php/provide/vod/`
-- 越南资源站 — `https://api.vnzyz.com/api.php/provide/vod/`
 - 辣椒资源|AV — `https://apilj.com/api.php/provide/vod/`
 - 速博|点播 — `https://subocaiji.com/api.php/provide/vod/`
 - 速播┃资源 — `https://subocj.com/api.php/provide/vod/`
@@ -143,6 +143,7 @@
 - 索尼|点播 — `https://suoniapi.com/api.php/provide/vod/`
 - 索尼采集站 — `https://suonizy.net/api.php/provide/vod/`
 - 茅台资源站 — `https://mtzy5.com/api.php/provide/vod/`
+- 越南资源站 — `https://api.vnzyz.com/api.php/provide/vod/`
 - 闪电|点播 — `http://sdzyapi.com/api.php/provide/vod/`
 - 魔都动漫 — `https://caiji.moduapi.cc/api.php/provide/vod/from/mdm3u8/`
 - 🎬茅台资源 — `https://caiji.maotaizy.cc/api.php/provide/vod/`

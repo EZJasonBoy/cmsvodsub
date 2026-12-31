@@ -361,11 +361,6 @@
       "api": "https://haohuazy.com/api.php/provide/vod/"
     },
     {
-      "name": "越南资源站",
-      "type": 1,
-      "api": "https://api.vnzyz.com/api.php/provide/vod/"
-    },
-    {
       "name": "辣椒资源|AV",
       "type": 1,
       "api": "https://apilj.com/api.php/provide/vod/"
@@ -549,6 +544,11 @@
       "name": "茅台资源站",
       "type": 1,
       "api": "https://mtzy5.com/api.php/provide/vod/"
+    },
+    {
+      "name": "越南资源站",
+      "type": 1,
+      "api": "https://api.vnzyz.com/api.php/provide/vod/"
     },
     {
       "name": "闪电|点播",
@@ -836,6 +836,12 @@
       "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/rou.js"
     },
     {
+      "name": "花都影視",
+      "type": 3,
+      "api": "csp_hdys",
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/hdys.js"
+    },
+    {
       "name": "蜡笔盘 | PAN",
       "type": 3,
       "api": "csp_labi",
@@ -974,6 +980,12 @@
       "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/twivideo.js"
     },
     {
+      "name": "哔滴影视",
+      "type": 3,
+      "api": "csp_bde4",
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/bdys.js"
+    },
+    {
       "name": "天逸搜 | PAN搜索",
       "type": 3,
       "api": "csp_tianyiso",
@@ -1014,12 +1026,6 @@
       "type": 3,
       "api": "csp_wogg",
       "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/wogg.js"
-    },
-    {
-      "name": "花都影視",
-      "type": 3,
-      "api": "csp_hdys",
-      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/hdys.js"
     },
     {
       "name": "默认分组",
@@ -1200,12 +1206,6 @@
       "type": 3,
       "api": "csp_nanfdj",
       "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/nanfdj.js"
-    },
-    {
-      "name": "哔滴影视",
-      "type": 3,
-      "api": "csp_bde4",
-      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/bdys.js"
     },
     {
       "name": "嗷嗚動漫",
