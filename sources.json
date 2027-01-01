@@ -150,11 +150,6 @@
     "note": "2027-01-01 实测OK(搜索可用)"
   },
   {
-    "name": "新4K采集",
-    "api": "http://cmsyun2.qijiyun.vip/api.php/provide/vod/",
-    "note": "2027-01-01 实测OK(搜索可用)"
-  },
-  {
     "name": "新极品资源站",
     "api": "https://jipinvip1.com/api.php/provide/vod/",
     "note": "2027-01-01 实测OK(搜索可用)"
@@ -247,6 +242,11 @@
   {
     "name": "爱奇艺资源站",
     "api": "https://iqiyizyapi.com/api.php/provide/vod/",
+    "note": "2027-01-01 实测OK(搜索可用)"
+  },
+  {
+    "name": "猫眼资源",
+    "api": "https://api.maoyanapi.top/api.php/provide/vod/",
     "note": "2027-01-01 实测OK(搜索可用)"
   },
   {
