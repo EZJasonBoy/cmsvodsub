@@ -1,12 +1,12 @@
 # XPTV 订阅构建报告
 
-- 更新时间: 2026-12-31 20:13 (Asia/Shanghai)
+- 更新时间: 2027-01-01 07:38 (Asia/Shanghai)
 - 主订阅: `https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/subscription.json`
 - 国内直连: `https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/subscription-cn.json`
 - CDN 版: `https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/subscription-cdn.json`
 - 严格联通版: `https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/subscription-strict.json`
 - 实际写入: 233 个站点 (CMS 113 + JS 120)
-- 严格联通版: 180 个站点 (CMS 搜索可用 99 + JS 目标站有响应 81)
+- 严格联通版: 181 个站点 (CMS 搜索可用 99 + JS 目标站有响应 82)
 - 镜像脚本: `xptv/js/` 共 120 个，语法校验通过 120 个
 - 主订阅 ext 抽样: 本地镜像 OK | 远端 OK
 
@@ -20,13 +20,14 @@
 
 ## JS 目标站探测分布
 
-- HTTP200: 53
-- FAIL: 21
+- HTTP200: 52
+- FAIL: 20
 - NOSITE: 18
-- HTTP403: 16
+- HTTP403: 17
 - HTTP404: 8
 - HTTP503: 2
 - HTTP502: 1
+- HTTP444: 1
 - HTTP522: 1
 
 ## 搜索可用的 CMS 接口

@@ -836,12 +836,6 @@
       "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/rou.js"
     },
     {
-      "name": "花都影視",
-      "type": 3,
-      "api": "csp_hdys",
-      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/hdys.js"
-    },
-    {
       "name": "蜡笔盘 | PAN",
       "type": 3,
       "api": "csp_labi",
@@ -1010,6 +1004,12 @@
       "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/uua.js"
     },
     {
+      "name": "木偶 | PAN",
+      "type": 3,
+      "api": "csp_muou",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/muou.js"
+    },
+    {
       "name": "欧乐🪜",
       "type": 3,
       "api": "csp_Olevod",
@@ -1026,6 +1026,12 @@
       "type": 3,
       "api": "csp_wogg",
       "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/wogg.js"
+    },
+    {
+      "name": "花都影視",
+      "type": 3,
+      "api": "csp_hdys",
+      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/hdys.js"
     },
     {
       "name": "默认分组",
@@ -1236,12 +1242,6 @@
       "type": 3,
       "api": "csp_mihdr",
       "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/mihdr.js"
-    },
-    {
-      "name": "木偶 | PAN",
-      "type": 3,
-      "api": "csp_muou",
-      "ext": "https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/muou.js"
     },
     {
       "name": "白嫖 | PAN",
