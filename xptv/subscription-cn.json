@@ -161,6 +161,11 @@
       "api": "http://ffzy.tv/api.php/provide/vod/"
     },
     {
+      "name": "新4K采集",
+      "type": 1,
+      "api": "http://cmsyun2.qijiyun.vip/api.php/provide/vod/"
+    },
+    {
       "name": "新极品资源站",
       "type": 1,
       "api": "https://jipinvip1.com/api.php/provide/vod/"
@@ -244,11 +249,6 @@
       "name": "母鸡资源(镜像)",
       "type": 1,
       "api": "https://mujiziyuan01.com/api.php/provide/vod/"
-    },
-    {
-      "name": "滴滴",
-      "type": 1,
-      "api": "https://api.ddapi.cc/api.php/provide/vod/"
     },
     {
       "name": "爱奇艺资源站",
@@ -836,6 +836,12 @@
       "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/rou.js"
     },
     {
+      "name": "花都影視",
+      "type": 3,
+      "api": "csp_hdys",
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/hdys.js"
+    },
+    {
       "name": "蜡笔盘 | PAN",
       "type": 3,
       "api": "csp_labi",
@@ -1020,12 +1026,6 @@
       "type": 3,
       "api": "csp_wogg",
       "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/wogg.js"
-    },
-    {
-      "name": "花都影視",
-      "type": 3,
-      "api": "csp_hdys",
-      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/js/hdys.js"
     },
     {
       "name": "默认分组",

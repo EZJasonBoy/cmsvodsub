@@ -1,6 +1,6 @@
 # XPTV 订阅构建报告
 
-- 更新时间: 2027-01-01 20:29 (Asia/Shanghai)
+- 更新时间: 2027-01-02 07:08 (Asia/Shanghai)
 - 主订阅: `https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/subscription.json`
 - 国内直连: `https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/subscription-cn.json`
 - CDN 版: `https://raw.githubusercontent.com/EZJasonBoy/cmsvodsub/main/xptv/subscription-cdn.json`
@@ -16,14 +16,14 @@
 | --- | --- | --- |
 | fangkuia/XPTV | OK | 19 / 440 |
 | Yswag/xptv-extensions | OK | 7 / 42 |
-| 本仓库 sources.json (只读) | OK | 1 / 79 |
+| 本仓库 sources.json (只读) | OK | 1 / 80 |
 
 ## JS 目标站探测分布
 
-- HTTP200: 52
+- HTTP200: 53
 - FAIL: 21
 - NOSITE: 18
-- HTTP403: 17
+- HTTP403: 16
 - HTTP404: 8
 - HTTP503: 2
 - HTTP502: 1
@@ -63,6 +63,7 @@
 - 巨量┃资源 — `http://caiji.jjzyapi.com/api.php/provide/vod/`
 - 巨量资源 — `https://api.juliang.live/api/provide/vod/`
 - 影视 | 非凡[直连] — `http://ffzy.tv/api.php/provide/vod/`
+- 新4K采集 — `http://cmsyun2.qijiyun.vip/api.php/provide/vod/`
 - 新极品资源站 — `https://jipinvip1.com/api.php/provide/vod/`
 - 新浪|点播 — `https://api.xinlangapi.com/xinlangapi.php/provide/vod/`
 - 无尽|点播 — `https://api.wujinapi.com/api.php/provide/vod/`
@@ -80,7 +81,6 @@
 - 母鸡资源 — `https://mujiziyuan00.com/api.php/provide/vod/`
 - 母鸡资源(主站) — `https://mujiziyuan.com/api.php/provide/vod/`
 - 母鸡资源(镜像) — `https://mujiziyuan01.com/api.php/provide/vod/`
-- 滴滴 — `https://api.ddapi.cc/api.php/provide/vod/`
 - 爱奇艺资源站 — `https://iqiyizyapi.com/api.php/provide/vod/`
 - 猫眼资源 — `https://api.maoyanapi.top/api.php/provide/vod/`
 - 玉兔资源|AV — `https://apiyutu.com/api.php/provide/vod/`
